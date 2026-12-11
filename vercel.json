@@ -3,24 +3,6 @@
   "name": "drex-disaster-training",
   "routes": [
     {
-      "src": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "drex-disaster-training\\.vercel\\.app"
-        }
-      ],
-      "dest": "/maintenance.html",
-      "status": 503,
-      "headers": {
-        "Cache-Control": "no-store, max-age=0",
-        "X-Robots-Tag": "noindex, nofollow, noarchive",
-        "X-Content-Type-Options": "nosniff",
-        "X-Frame-Options": "DENY",
-        "Referrer-Policy": "no-referrer"
-      }
-    },
-    {
       "src": "/command-map.html",
       "headers": {
         "X-Frame-Options": "SAMEORIGIN",
